@@ -112,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Syed-Danish18/DSA-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/Syed-Danish18/DSA-/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
