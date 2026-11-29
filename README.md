@@ -116,4 +116,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/Syed-Danish18/DSA-/tree/master/0176-second-highest-salary) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Syed-Danish18/DSA-/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Syed-Danish18/DSA-/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
