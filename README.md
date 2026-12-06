@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Syed-Danish18/DSA-/tree/master/0682-baseball-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Syed-Danish18/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Syed-Danish18/DSA-/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2747-count-zero-request-servers](https://github.com/Syed-Danish18/DSA-/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Syed-Danish18/DSA-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Syed-Danish18/DSA-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Syed-Danish18/DSA-/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Stack
 |  |
@@ -130,9 +132,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Syed-Danish18/DSA-/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Syed-Danish18/DSA-/tree/master/0682-baseball-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Syed-Danish18/DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
