@@ -1,30 +1,25 @@
 class Solution {
     public int minimumBuckets(String s) {
+        int n = s.length();
         int count = 0;
-        char[] arr = s.toCharArray();
+        int last = -2; 
 
-        for (int i = 0; i < arr.length; i++) {
+        for (int i = 0; i < n; i++) {
+            if (s.charAt(i) != 'H') continue;
+            if (last == i - 1) continue;
 
-            if (arr[i] == 'H') {
-
-                if (i > 0 && arr[i - 1] == 'B') {
-                    continue;
-                }
-
-                if (i + 1 < arr.length && arr[i + 1] == '.') {
-                    count++;
-                    arr[i + 1] = 'B';
-                }
-                else if (i > 0 && arr[i - 1] == '.') {
-                    count++;
-                    arr[i - 1] = 'B';
-                }
-                else {
-                    return -1;
-                }
+            if (i + 1 < n && s.charAt(i + 1) == '.') {
+                count++;
+                last = i + 1;
+            }
+            else if (i > 0 && s.charAt(i - 1) == '.') {
+                count++;
+                last = i - 1;
+            }
+            else {
+                return -1;
             }
         }
-
         return count;
     }
 }
