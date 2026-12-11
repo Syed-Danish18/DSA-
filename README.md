@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Syed-Danish18/DSA-/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Syed-Danish18/DSA-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Syed-Danish18/DSA-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/Syed-Danish18/DSA-/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Syed-Danish18/DSA-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Syed-Danish18/DSA-/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Syed-Danish18/DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/Syed-Danish18/DSA-/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
