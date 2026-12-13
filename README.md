@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Syed-Danish18/DSA-/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/Syed-Danish18/DSA-/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Syed-Danish18/DSA-/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Syed-Danish18/DSA-/tree/master/0844-backspace-string-compare) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Syed-Danish18/DSA-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Syed-Danish18/DSA-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3983-subsequence-after-one-replacement](https://github.com/Syed-Danish18/DSA-/tree/master/3983-subsequence-after-one-replacement) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/Syed-Danish18/DSA-/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Syed-Danish18/DSA-/tree/master/0392-is-subsequence) |
+| [0844-backspace-string-compare](https://github.com/Syed-Danish18/DSA-/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/Syed-Danish18/DSA-/tree/master/1544-make-the-string-great) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Syed-Danish18/DSA-/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Syed-Danish18/DSA-/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Syed-Danish18/DSA-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Syed-Danish18/DSA-/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Syed-Danish18/DSA-/tree/master/0844-backspace-string-compare) |
 | [1544-make-the-string-great](https://github.com/Syed-Danish18/DSA-/tree/master/1544-make-the-string-great) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Syed-Danish18/DSA-/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Syed-Danish18/DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Syed-Danish18/DSA-/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Syed-Danish18/DSA-/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/Syed-Danish18/DSA-/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Syed-Danish18/DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
