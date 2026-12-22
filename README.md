@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/Syed-Danish18/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Syed-Danish18/DSA-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1992-find-all-groups-of-farmland](https://github.com/Syed-Danish18/DSA-/tree/master/1992-find-all-groups-of-farmland) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Syed-Danish18/DSA-/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Syed-Danish18/DSA-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/Syed-Danish18/DSA-/tree/master/2104-sum-of-subarray-ranges) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/Syed-Danish18/DSA-/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Syed-Danish18/DSA-/tree/master/0844-backspace-string-compare) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Syed-Danish18/DSA-/tree/master/2073-time-needed-to-buy-tickets) |
 | [2295-replace-elements-in-an-array](https://github.com/Syed-Danish18/DSA-/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Syed-Danish18/DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Syed-Danish18/DSA-/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Syed-Danish18/DSA-/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/Syed-Danish18/DSA-/tree/master/0387-first-unique-character-in-a-string) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Syed-Danish18/DSA-/tree/master/2073-time-needed-to-buy-tickets) |
 ## Counting
 |  |
 | ------- |
