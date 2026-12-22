@@ -1,30 +1,19 @@
 class Solution {
     public int timeRequiredToBuy(int[] tickets, int k) {
-        Queue<Integer> q = new LinkedList<>();
-        Queue<Integer> index = new LinkedList<>();
-
         int count = 0;
+        int i = 0;
 
-        for (int i = 0; i < tickets.length; i++) {
-            q.offer(tickets[i]);
-            index.offer(i);
-        }
+        while (tickets[k] != 0) {
 
-        while (!q.isEmpty()) {
+            if (tickets[i] > 0) {
+                tickets[i]--;
+                count++;
+            }
 
-            int val = q.poll();
-            int idx = index.poll();
+            i++;
 
-            val--;
-            count++;
-
-            if (val == 0) {
-                if (idx == k) {
-                    return count;
-                }
-            } else {
-                q.offer(val);
-                index.offer(idx);
+            if (i == tickets.length) {
+                i = 0;
             }
         }
 
