@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Syed-Danish18/DSA-/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Syed-Danish18/DSA-/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Syed-Danish18/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Syed-Danish18/DSA-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Syed-Danish18/DSA-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -227,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Syed-Danish18/DSA-/tree/master/0387-first-unique-character-in-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Syed-Danish18/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Syed-Danish18/DSA-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
