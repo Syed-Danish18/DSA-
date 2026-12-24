@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Syed-Danish18/DSA-/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/Syed-Danish18/DSA-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Syed-Danish18/DSA-/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Syed-Danish18/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Syed-Danish18/DSA-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Syed-Danish18/DSA-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/Syed-Danish18/DSA-/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/Syed-Danish18/DSA-/tree/master/0392-is-subsequence) |
+| [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Syed-Danish18/DSA-/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Syed-Danish18/DSA-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Syed-Danish18/DSA-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/Syed-Danish18/DSA-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Syed-Danish18/DSA-/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -242,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Syed-Danish18/DSA-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -250,4 +254,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Syed-Danish18/DSA-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
