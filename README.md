@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Syed-Danish18/DSA-/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/Syed-Danish18/DSA-/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Syed-Danish18/DSA-/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Syed-Danish18/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Syed-Danish18/DSA-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Syed-Danish18/DSA-/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Syed-Danish18/DSA-/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Syed-Danish18/DSA-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Syed-Danish18/DSA-/tree/master/1992-find-all-groups-of-farmland) |
 ## Queue
 |  |
@@ -255,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/Syed-Danish18/DSA-/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/Syed-Danish18/DSA-/tree/master/1025-divisor-game) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
