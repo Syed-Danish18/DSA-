@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0101-symmetric-tree](https://github.com/Syed-Danish18/DSA-/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Syed-Danish18/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0101-symmetric-tree](https://github.com/Syed-Danish18/DSA-/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0672-bulb-switcher-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0672-bulb-switcher-ii) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/Syed-Danish18/DSA-/tree/master/0101-symmetric-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Syed-Danish18/DSA-/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Syed-Danish18/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1992-find-all-groups-of-farmland](https://github.com/Syed-Danish18/DSA-/tree/master/1992-find-all-groups-of-farmland) |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0094-binary-tree-inorder-traversal) |
+| [0101-symmetric-tree](https://github.com/Syed-Danish18/DSA-/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Syed-Danish18/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Syed-Danish18/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
